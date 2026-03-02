@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Fabrizzio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+    <div class="card shadow">
+
+        <!-- BARRA GRIS SUPERIOR -->
+        <div class="card-header bg-light">
+            <h4 class="mb-0 fw-bold">Payment form example</h4>
+        </div>
+
+        <div class="card-body">
+
+            <!-- ALERTA -->
+            <div class="alert alert-danger">
+                Some fields are missing
+            </div>
+
+            <form>
+
+                <!-- FILA 1 -->
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">Card #</label>
+                        <input type="text" class="form-control" placeholder="XXXXXXXXXXXXXXXX">
+                    </div>
+
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">CVC #</label>
+                        <input type="text" class="form-control" placeholder="0000">
+                    </div>
+
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">Amount</label>
+                        <div class="input-group">
+                            <span class="input-group-text">$</span>
+                            <input type="text" class="form-control" placeholder="Amount">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FILA 2 -->
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">First Name</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">Last Name</label>
+                        <input type="text" class="form-control">
+                    </div>
+                </div>
+
+                <!-- FILA 3 -->
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">City</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">State</label>
+                        <select class="form-select">
+                            <option selected>Pick a state</option>
+                            <option>Florida</option>
+                            <option>California</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-3">
+                        <label class="form-label fw-bold">Postal Code</label>
+                        <input type="text" class="form-control">
+                    </div>
+                </div>
+
+                <!-- FILA 4 -->
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">We accept:</label>
+
+                        <div class="card-icons">
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="cardType" id="visa">
+                                <label for="visa">
+                                    <i class="fa-brands fa-cc-visa card-icon"></i>
+                                </label>
+                            </div>
+
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="cardType" id="mastercard">
+                                <label for="mastercard">
+                                    <i class="fa-brands fa-cc-mastercard card-icon"></i>
+                                </label>
+                            </div>
+
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="cardType" id="amex">
+                                <label for="amex">
+                                    <i class="fa-brands fa-cc-amex card-icon"></i>
+                                </label>
+                            </div>
+
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="cardType" id="discover">
+                                <label for="discover">
+                                    <i class="fa-brands fa-cc-discover card-icon"></i>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">Message</label>
+                        <textarea class="form-control" rows="4"></textarea>
+                        <small class="text-muted">Add any notes here.</small>
+                    </div>
+                </div>
+
+            </form>
+        </div>
+
+        <!-- BARRA GRIS INFERIOR -->
+        <div class="card-footer bg-light d-flex justify-content-end">
+            <button type="button" class="btn btn-secondary me-2">Cancel</button>
+            <button type="submit" class="btn btn-primary">Send</button>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

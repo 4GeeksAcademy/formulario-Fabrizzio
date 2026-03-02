@@ -1,0 +1,9 @@
+.card-icons {
+    background-color: #6c757d;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    gap: 15px;
+    width: fit-content;
+}
